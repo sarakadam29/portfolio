@@ -1,0 +1,137 @@
+.scrap-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  background-color: var(--bg-navbar);
+  border-bottom: var(--border-ink);
+}
+
+.scrap-navbar__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 62px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.scrap-navbar__logo {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 0.15s ease;
+}
+
+.scrap-navbar__logo:hover {
+  transform: rotate(-2deg) scale(1.03);
+}
+
+.navbar-brand-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.brand-char {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3.6px var(--ink);
+  text-shadow: 2px 2px 0 var(--ink);
+}
+
+.brand-char--coral {
+  color: var(--coral);
+}
+
+.brand-char--mustard {
+  color: var(--mustard);
+}
+
+.brand-char--cream {
+  color: var(--bg-paper);
+}
+
+.scrap-navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.scrap-navbar__link {
+  position: relative;
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding: 6px 4px;
+  transition: transform 0.14s ease;
+}
+
+.scrap-navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1px;
+  height: 3px;
+  background-color: var(--mustard);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.16s ease;
+}
+
+.scrap-navbar__link:hover::after,
+.scrap-navbar__link.is-active::after {
+  transform: scaleX(1);
+}
+
+.scrap-navbar__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 15px;
+  background-color: var(--bg-paper);
+  border: var(--border-ink-thin);
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+.scrap-navbar__cta:hover {
+  background-color: var(--scrap-yellow);
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 3.5px 3.5px 0 var(--ink);
+}
+
+@media (max-width: 768px) {
+  .scrap-navbar__inner {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .scrap-navbar__links {
+    gap: 14px;
+  }
+
+  .scrap-navbar__link {
+    font-size: 0.72rem;
+  }
+
+  .scrap-navbar__cta {
+    display: none;
+  }
+}

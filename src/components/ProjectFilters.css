@@ -1,0 +1,33 @@
+.project-filters {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 18px auto 34px;
+}
+
+.project-filter-pill {
+  padding: 8px 18px;
+  background-color: var(--bg-paper);
+  border: var(--border-ink-thin);
+  border-radius: 999px;
+  box-shadow: 2.5px 2.5px 0 var(--ink);
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+.project-filter-pill:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3.5px 3.5px 0 var(--ink);
+}
+
+.project-filter-pill.is-active {
+  background-color: var(--mustard);
+}

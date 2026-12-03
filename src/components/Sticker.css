@@ -1,0 +1,118 @@
+.sticker-svg {
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(2px 2px 0 rgba(34, 34, 34, 0.22));
+}
+
+/* Washi tape strips */
+.washi-tape {
+  position: absolute;
+  width: 82px;
+  height: 24px;
+  z-index: 6;
+  pointer-events: none;
+  border-left: 2px dashed rgba(34, 34, 34, 0.16);
+  border-right: 2px dashed rgba(34, 34, 34, 0.16);
+  box-shadow: 0 1px 2px rgba(34, 34, 34, 0.15);
+  opacity: 0.92;
+}
+
+.washi-tape--kraft {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(237, 219, 179, 0.88),
+    rgba(237, 219, 179, 0.88) 7px,
+    rgba(227, 203, 152, 0.88) 7px,
+    rgba(227, 203, 152, 0.88) 14px
+  );
+}
+
+.washi-tape--blue-grid {
+  background-color: rgba(186, 212, 240, 0.85);
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.55) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+
+.washi-tape--pink-stripe {
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(244, 198, 210, 0.88),
+    rgba(244, 198, 210, 0.88) 6px,
+    rgba(255, 240, 244, 0.88) 6px,
+    rgba(255, 240, 244, 0.88) 12px
+  );
+}
+
+/* Scalloped starburst seal */
+.sticker-scalloped {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  filter: drop-shadow(2px 3px 0 #222222);
+}
+
+.sticker-scalloped__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sticker-scalloped__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+  padding: 8px;
+}
+
+.sticker-scalloped__text {
+  font-family: var(--font-heading);
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.08;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+/* Oval pill badge sticker */
+.sticker-oval {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: var(--border-ink-thin);
+  border-radius: 999px;
+  box-shadow: 2.5px 2.5px 0 var(--ink);
+  font-family: var(--font-heading);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.sticker-oval--mustard {
+  background-color: var(--mustard);
+}
+
+.sticker-oval--peach {
+  background-color: var(--peach-sticker);
+}
+
+.sticker-oval--cream {
+  background-color: var(--bg-paper);
+}

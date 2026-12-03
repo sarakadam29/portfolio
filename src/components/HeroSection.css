@@ -1,0 +1,170 @@
+.hero-section {
+  position: relative;
+  z-index: 2;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.hero-title {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 18px;
+  user-select: none;
+}
+
+.cutout-word {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* Individual torn-paper cutout letter */
+.cutout-letter {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 11px 7px;
+  margin: 0 -2px;
+  background-color: var(--cutout-bg);
+  color: var(--cutout-fg);
+  font-family: 'Titan One', var(--font-display);
+  font-size: clamp(2.25rem, 4.1vw, 3.65rem);
+  font-weight: 400;
+  line-height: 0.95;
+  transform: rotate(var(--cutout-rot)) translateY(var(--cutout-y));
+  filter: drop-shadow(2px 3px 0 rgba(34, 34, 34, 0.28));
+  transition: transform 0.16s ease, filter 0.16s ease;
+}
+
+.cutout-letter:hover {
+  z-index: 5;
+  transform: rotate(0deg) translateY(-4px) scale(1.08);
+  filter: drop-shadow(3px 5px 0 rgba(34, 34, 34, 0.35));
+}
+
+/* Irregular hand-cut paper silhouettes */
+.cutout-letter--clip-0 {
+  clip-path: polygon(
+    6% 4%, 44% 0%, 82% 5%, 97% 14%, 100% 52%, 94% 91%, 62% 99%, 18% 95%, 2% 84%, 0% 38%
+  );
+}
+
+.cutout-letter--clip-1 {
+  clip-path: polygon(
+    3% 10%, 34% 2%, 74% 0%, 96% 9%, 99% 46%, 95% 88%, 72% 100%, 28% 96%, 4% 89%, 0% 48%
+  );
+}
+
+.cutout-letter--clip-2 {
+  clip-path: polygon(
+    8% 0%, 52% 4%, 92% 1%, 100% 24%, 96% 68%, 99% 94%, 56% 100%, 10% 94%, 0% 70%, 3% 28%
+  );
+}
+
+.cutout-letter--clip-3 {
+  clip-path: polygon(
+    2% 12%, 28% 1%, 68% 3%, 98% 11%, 96% 56%, 100% 92%, 66% 98%, 22% 97%, 0% 82%, 4% 42%
+  );
+}
+
+.hero-subtitle-pill {
+  display: inline-block;
+  padding: 7px 22px;
+  background-color: var(--bg-paper);
+  border: var(--border-ink-thin);
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+/* Right Sticker Cluster */
+.hero-stickers-right {
+  position: absolute;
+  top: 20px;
+  right: 16px;
+  width: 150px;
+  height: 140px;
+}
+
+.hero-sticker {
+  position: absolute;
+  transition: transform 0.18s ease;
+}
+
+.hero-sticker--scalloped {
+  top: -10px;
+  left: 10px;
+  transform: rotate(-9deg);
+}
+
+.hero-sticker--scalloped:hover {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+.hero-sticker--flower {
+  top: 56px;
+  left: -6px;
+  transform: rotate(-12deg);
+}
+
+.hero-sticker--left-oval {
+  bottom: -2px;
+  left: 14px;
+  transform: rotate(-5deg);
+}
+
+.hero-sticker--sparkle-lg {
+  top: 2px;
+  left: 4px;
+  transform: rotate(8deg);
+}
+
+.hero-sticker--sparkle-sm {
+  top: 32px;
+  left: 40px;
+}
+
+.hero-sticker--smiley {
+  top: 6px;
+  right: 8px;
+  transform: rotate(9deg);
+}
+
+.hero-sticker--right-oval {
+  bottom: 8px;
+  right: 4px;
+  transform: rotate(-6deg);
+}
+
+@media (max-width: 1120px) {
+  .hero-stickers-right {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-section {
+    padding: 24px 16px 18px;
+  }
+}

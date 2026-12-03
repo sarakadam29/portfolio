@@ -1,0 +1,171 @@
+.project-card {
+  position: relative;
+  background-color: var(--bg-paper);
+  border: var(--border-ink);
+  border-radius: 6px;
+  box-shadow: 4px 4px 0 var(--ink);
+  padding: 20px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.project-card__tape-tl {
+  top: -10px;
+  left: 12px;
+  width: 58px;
+  height: 18px;
+  transform: rotate(-18deg);
+}
+
+.project-card__tape-tr {
+  top: -10px;
+  right: 44px;
+  width: 54px;
+  height: 18px;
+  transform: rotate(15deg);
+}
+
+/* Compact Status Badges */
+.project-card__starburst {
+  position: absolute;
+  top: -15px;
+  right: -11px;
+  width: 62px;
+  height: 62px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(2px 2px 0 #222222);
+  transform: rotate(8deg);
+}
+
+.project-card__starburst-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.project-card__starburst-text {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-heading);
+  font-size: 0.46rem;
+  font-weight: 800;
+  line-height: 1.08;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 0 6px;
+  color: var(--ink);
+}
+
+.project-card__stamp {
+  position: absolute;
+  top: -9px;
+  right: -8px;
+  z-index: 6;
+  padding: 4px 9px;
+  background-color: var(--scrap-mint);
+  border: var(--border-ink-thin);
+  border-radius: 4px;
+  box-shadow: 2px 2px 0 var(--ink);
+  font-family: var(--font-heading);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transform: rotate(7deg);
+}
+
+/* Header */
+.project-card__header {
+  padding-right: 40px;
+}
+
+.project-card__number {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: var(--coral);
+  margin-bottom: 4px;
+}
+
+.project-card__title {
+  margin: 0 0 7px;
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.18;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.project-card__desc {
+  margin: 0;
+  font-size: 0.81rem;
+  line-height: 1.48;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+/* Tech tags */
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.project-card__tag {
+  padding: 3px 10px;
+  background: var(--bg-cream);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  font-family: var(--font-heading);
+  font-size: 0.64rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Footer Action Buttons */
+.project-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.project-card__btn {
+  flex: 1 1 120px;
+  padding: 9px 12px;
+  font-size: 0.72rem;
+  box-shadow: 2.5px 2.5px 0 var(--ink);
+}
+
+.project-card__btn--green {
+  background-color: var(--lime);
+}
+
+.project-card__btn--green:hover {
+  background-color: #6cc945;
+}
+
+.project-card__category-note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 8px 12px;
+  background: var(--bg-cream);
+  border: 1.8px dashed var(--ink);
+  border-radius: 6px;
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}

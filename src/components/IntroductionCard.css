@@ -1,0 +1,81 @@
+.intro-card {
+  position: relative;
+  z-index: 2;
+  background-color: var(--bg-paper);
+  border: var(--border-ink);
+  border-radius: 4px;
+  box-shadow: var(--shadow-lg);
+  padding: 30px 30px 28px;
+}
+
+.intro-card__tape-top {
+  top: -12px;
+  left: -18px;
+  transform: rotate(-32deg);
+}
+
+.intro-card__tape-bottom {
+  bottom: -10px;
+  left: -14px;
+  width: 76px;
+  transform: rotate(22deg);
+}
+
+.intro-card__star-top {
+  position: absolute;
+  top: 28px;
+  left: -20px;
+  z-index: 4;
+  transform: rotate(-12deg);
+}
+
+.intro-card__star-mid {
+  position: absolute;
+  top: 122px;
+  left: -18px;
+  z-index: 4;
+  transform: rotate(14deg);
+}
+
+.intro-card__headline {
+  margin: 0 0 18px;
+  font-family: var(--font-heading);
+  font-size: 1.52rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.intro-card__bullets {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.intro-card__bullet {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.intro-card__bullet-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: inline-flex;
+}
+
+.intro-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}

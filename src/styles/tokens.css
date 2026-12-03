@@ -1,0 +1,46 @@
+:root {
+  /* Paper & Scrapbook Surfaces */
+  --bg-cream: #faf3e3;
+  --bg-paper: #fffdf7;
+  --bg-navbar: #fdf9ee;
+  --grid-line: #e5dbc9;
+
+  /* Scrapbook Accent Paper Patches */
+  --scrap-blue: #dce9f5;
+  --scrap-blue-grid: #c8d9ea;
+  --scrap-pink: #f7dce2;
+  --scrap-pink-grid: #ebc6cf;
+  --scrap-tan: #eadcc6;
+  --scrap-tan-grid: #d8c6aa;
+  --scrap-yellow: #fbf0be;
+  --scrap-yellow-grid: #e8da98;
+  --scrap-mint: #dceee2;
+
+  /* Ink & Outlines */
+  --ink: #222222;
+  --ink-soft: #44403c;
+  --ink-muted: #6b655e;
+
+  /* Retro Pop Colors */
+  --coral: #f06d53;
+  --coral-hover: #e55b40;
+  --mustard: #f3c644;
+  --mustard-hover: #ebb82b;
+  --periwinkle: #8da6e8;
+  --lime: #7ed957;
+  --peach-sticker: #f5d8b8;
+  --mint-tag: #c9edd8;
+
+  /* Typography */
+  --font-display: 'Fredoka', 'Plus Jakarta Sans', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'Space Grotesk', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  /* Borders & Hard Comic Shadows */
+  --border-ink: 2.5px solid var(--ink);
+  --border-ink-thin: 2px solid var(--ink);
+  --shadow-sm: 2px 2px 0 var(--ink);
+  --shadow-md: 4px 4px 0 var(--ink);
+  --shadow-lg: 6px 6px 0 var(--ink);
+}

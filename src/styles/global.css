@@ -1,0 +1,127 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Graph-paper canvas texture */
+.graph-paper-bg {
+  background-color: var(--bg-cream);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Layered pastel graph-paper scraps */
+.paper-scrap {
+  position: absolute;
+  pointer-events: none;
+  border: 1.5px solid rgba(34, 34, 34, 0.14);
+  box-shadow: 2px 3px 0 rgba(34, 34, 34, 0.08);
+  z-index: 0;
+}
+
+.paper-scrap--blue {
+  background-color: var(--scrap-blue);
+  background-image:
+    linear-gradient(to right, var(--scrap-blue-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--scrap-blue-grid) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.paper-scrap--pink {
+  background-color: var(--scrap-pink);
+  background-image:
+    linear-gradient(to right, var(--scrap-pink-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--scrap-pink-grid) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.paper-scrap--tan {
+  background-color: var(--scrap-tan);
+  background-image:
+    linear-gradient(to right, var(--scrap-tan-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--scrap-tan-grid) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.paper-scrap--yellow {
+  background-color: var(--scrap-yellow);
+  background-image:
+    linear-gradient(to right, var(--scrap-yellow-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--scrap-yellow-grid) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Scrapbook buttons */
+.scrap-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: var(--border-ink-thin);
+  border-radius: 6px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--bg-paper);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+.scrap-btn:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 4.5px 4.5px 0 var(--ink);
+}
+
+.scrap-btn:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1.5px 1.5px 0 var(--ink);
+}
+
+.scrap-btn--coral {
+  background: var(--coral);
+}
+
+.scrap-btn--coral:hover {
+  background: var(--coral-hover);
+}
+
+.scrap-btn--mustard {
+  background: var(--mustard);
+}
+
+.scrap-btn--mustard:hover {
+  background: var(--mustard-hover);
+}
+
+.scrap-btn--pill {
+  border-radius: 999px;
+}

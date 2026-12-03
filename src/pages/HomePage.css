@@ -1,0 +1,147 @@
+.portfolio-flow {
+  width: 100%;
+}
+
+.home-page {
+  position: relative;
+  min-height: calc(100vh - 64px);
+  overflow: hidden;
+  padding-bottom: 24px;
+}
+
+/* Scrapbook Marquee Transition Band */
+.scrap-marquee {
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--ink);
+  color: var(--bg-paper);
+  border-top: var(--border-ink);
+  padding: 11px 0;
+  white-space: nowrap;
+}
+
+.scrap-marquee__track {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  animation: scrapMarquee 26s linear infinite;
+}
+
+.scrap-marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.scrap-marquee__star {
+  color: var(--mustard);
+  font-size: 0.9rem;
+}
+
+@keyframes scrapMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.333%);
+  }
+}
+
+.home-page__container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6px 24px 12px;
+}
+
+/* Corner pastel graph-paper scraps */
+.home-scrap--tl {
+  top: 12px;
+  left: -40px;
+  width: 240px;
+  height: 220px;
+  transform: rotate(-4deg);
+}
+
+.home-scrap--bl {
+  bottom: -24px;
+  left: -30px;
+  width: 300px;
+  height: 240px;
+  transform: rotate(3deg);
+}
+
+.home-scrap--tr {
+  top: 20px;
+  right: -40px;
+  width: 260px;
+  height: 220px;
+  transform: rotate(3.5deg);
+}
+
+.home-scrap--br {
+  bottom: -20px;
+  right: -30px;
+  width: 320px;
+  height: 240px;
+  transform: rotate(-2.5deg);
+}
+
+/* Two-column main area */
+.home-intro-grid {
+  position: relative;
+  z-index: 2;
+  max-width: 1080px;
+  margin: 10px auto 0;
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  align-items: center;
+  gap: 44px;
+}
+
+/* Bottom Scroll Indicator */
+.home-scroll-cue {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.home-scroll-cue__btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  transition: transform 0.16s ease;
+}
+
+.home-scroll-cue__btn:hover {
+  transform: translateY(3px);
+}
+
+@media (max-width: 960px) {
+  .home-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 0 8px;
+  }
+
+  .home-scrap--tl,
+  .home-scrap--tr {
+    width: 150px;
+    height: 150px;
+  }
+}
