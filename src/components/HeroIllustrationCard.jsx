@@ -61,7 +61,7 @@ export default function HeroIllustrationCard() {
             <code>
               <span className="tok-kw">const</span>{' '}
               <span className="tok-var">sara</span> = {'{\n'}
-              {'  '}degree: <span className="tok-str">&quot;B.Tech CS (AI &amp; ML)&quot;</span>,{'\n'}
+              {'  '}degree: <span className="tok-str">&quot;B.Tech CE&quot;</span>,{'\n'}
               {'  '}campus: <span className="tok-str">&quot;SFIT • CGPA 9.27&quot;</span>,{'\n'}
               {'  '}focus: <span className="tok-str">&quot;AI &amp; Full-Stack Dev&quot;</span>,{'\n'}
               {'  '}stack: [<span className="tok-str">&quot;React&quot;</span>,{' '}
